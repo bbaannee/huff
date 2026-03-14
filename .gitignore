@@ -1,0 +1,15 @@
+build/
+huffman
+huffman.exe
+*.huff
+*.log
+.vscode/
+.vs/
+x64/
+Debug/
+Release/
+*.vcxproj.user
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
