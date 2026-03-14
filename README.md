@@ -2,7 +2,7 @@
 
 A lossless file compressor built from scratch in C++17 using the **Huffman coding** algorithm.
 
-![Build](https://github.com/bbaannee/huffman/actions/workflows/build.yml/badge.svg)
+![Build](https://github.com/bbaannee/huff/actions/workflows/build.yml/badge.svg)
 
 ## How It Works
 
